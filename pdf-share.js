@@ -19,8 +19,8 @@
   const goals=t=>gs.filter(e=>(e.team===t&&e.goalType!=='OG')||(e.team!==t&&e.goalType==='OG')).length;
   // PAGE 1 : 2 effectifs cote a cote, 15 joueurs par equipe.
   txt('FEUILLE DE MATCH',M,H-39,18,true);
-  txt(`${i.home||'Domicile'}  -  ${i.away||'Visiteurs'}     Score : ${goals(0)} - ${goals(1)}`,M,H-62,11,true);
-  txt(`Date : ${i.date||''}    Heure : ${i.time||''}    Championnat : ${i.league||''}    Lieu : ${i.venue||''}`,M,H-79,9);
+  txt(`${i.home||'Domicile'}   ${goals(0)} - ${goals(1)}   ${i.away||'Visiteurs'}`,M,H-62,12,true);
+ txt(`Date : ${i.date||''}   |   Heure : ${i.time||''}   |   Championnat : ${i.league||''}   |   Lieu : ${i.venue||''}`,M,H-79,9);
   const gap=16, col=(W-2*M-gap)/2, top=H-111;
   for(let team=0;team<2;team++){
    const x=M+team*(col+gap);
