@@ -24,7 +24,7 @@
   const gap=16, col=(W-2*M-gap)/2, top=H-111;
   for(let team=0;team<2;team++){
    const x=M+team*(col+gap);
-   txt(team===0?'EQUIPE A DOMICILE':'EQUIPE VISITEUSE',x,top,12,true);
+   txt(team===0?(i.home||'Domicile'):(i.away||'Visiteurs'),x,top,12,true);
    let y=top-13;
    const widths=[30,52,col-30-52-60-53,60,53];
    y=row(x,y,widths,['Pos.','N°','Joueur','Statut','Temps'],20,true);
