@@ -1,4 +1,4 @@
-const CACHE = 'delegue-foot-pwa-v25';
+const CACHE = 'delegue-foot-pwa-v26';
 
 const FILES = [
   './',
@@ -6,7 +6,7 @@ const FILES = [
   './app.js',
   './cartons.js','./passes-decisives.js',
   './pdf-share.js',
-  './ocr-test.js','./ocr-v10-noms.js','./equipes-noms.js','./historique-matchs.js','./sauvegarde-auto.js','./mise-a-jour.js',
+  './ocr-test.js','./ocr-v10-noms.js','./equipes-noms.js','./historique-matchs.js','./sauvegarde-auto.js','./mise-a-jour.js','./interface-v1.js',
   './manifest.webmanifest',
   './icon.svg'
 ];
