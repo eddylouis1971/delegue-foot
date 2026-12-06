@@ -49,7 +49,7 @@
    y-=17;
   }
   const full=W-2*M;
-  section('CHANGEMENTS',['Min','Equipe','Sortant','Entrant'],ev.filter(e=>e.kind==='sub').map(e=>[e.minute+"'",e.team===0?'Domicile':'Visiteurs',name(e.player),name(e.second)]),[48,110,full*.42,full*.58-158]);
+  section('CHANGEMENTS',['Min','Equipe','Sortant','Entrant'],ev.filter(e=>e.kind==='sub').map(e=>[e.minute+"'",e.team===0?(i.home||'Domicile'):(i.away||'Visiteurs'),name(e.player),name(e.second)]),[48,110,full*.42,full*.58-158]);
   section('BUTS MARQUES',['Min','Equipe','Buteur','Passe D','Type'],gs.map(e=>[e.minute+"'",e.team===0?'Domicile':'Visiteurs',name(e.player),(()=>{if(e.goalType!=='Jeu'||!e.second)return '-';const p=d.players.find(p=>p.id===e.second&&p.team===e.team);return p ? p.number + ' - ' + p.name : 'PASSEUR INTROUVABLE';})(),e.goalType]),[48,108,240,235,full-631]);
   section('CARTONS',['Min','Equipe','Joueur','Carte'],ev.filter(e=>e.kind==='yellow'||e.kind==='red').map(e=>[e.minute+"'",e.team===0?'Domicile':'Visiteurs',name(e.player),e.kind==='red'?'Rouge':'Jaune']),[48,120,full-288,120]);
   const excluded=d.players.filter(p=>ev.filter(e=>e.team===p.team&&e.player===p.id&&e.kind==='yellow').length>=2);
