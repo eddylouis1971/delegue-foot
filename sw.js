@@ -1,4 +1,4 @@
-const CACHE = 'delegue-foot-pwa-v17';
+const CACHE = 'delegue-foot-pwa-v18';
 
 const FILES = [
   './',
