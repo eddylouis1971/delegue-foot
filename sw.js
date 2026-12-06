@@ -6,7 +6,7 @@ const FILES = [
   './app.js',
   './cartons.js','./passes-decisives.js',
   './pdf-share.js',
-  './ocr-test.js','./ocr-v10-noms.js','./equipes-noms.js',
+  './ocr-test.js','./ocr-v10-noms.js','./equipes-noms.js','./historique-matchs.js',
   './manifest.webmanifest',
   './icon.svg'
 ];
